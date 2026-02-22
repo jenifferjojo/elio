@@ -1,0 +1,203 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  border: 0px;
+}
+
+svg {
+  width: 0px;
+  height: 0px;
+  position: absolute;
+  overflow: hidden;
+}
+
+section {
+  width: 100vw;
+  height: 70vh;
+  align-items: center;
+  justify-content: center;
+  /* background-color: red; */
+}
+
+section:nth-child(odd) {
+  background-color: #f7f6f6;
+}
+
+#page {
+  font-size: 20px;
+  font-family: "Lato", sans-serif;
+  color: #333;
+  /* background-color: aqua; */
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+}
+
+.center {
+  text-align: center;
+}
+
+.absolute-top {
+  position: absolute;
+  z-index: 1;
+}
+
+.main-image-container {
+  width: 100vw;
+  height: 55vh;
+  position: relative;
+  top: 0px;
+  left: 0px;
+}
+
+.main-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  clip-path: url("#wave-bottom");
+}
+
+.elio-logo {
+  width: 60%;
+  height: 65%;
+  object-fit: contain;
+  top: 19%;
+  left: 20%;
+}
+
+.description-section {
+  width: 45%;
+  height: 50%;
+  gap: 2em;
+
+}
+
+.description-heading {
+  font-size: 45px;
+  font-weight: 300;
+}
+
+.description {
+  font-size: 18px;
+  line-height: 1.3em;
+  font-weight: 300;
+  color: #444;
+}
+
+.trailer-outer-container {
+  width: 60%;
+  height: 58%;
+  justify-content: space-between;
+  /* background-color: rgb(57, 41, 148); */
+}
+
+.trailer-heading-container {
+  /* background-color: aliceblue; */
+}
+
+.sub-heading {
+  font-size: 36px;
+  font-family: "Lato", sans-serif;
+  font-weight: 300;
+}
+
+.trailer-container {
+  width: 100%;
+  height: 85%;
+  justify-content: space-between;
+  /* background-color: rgb(148, 12, 87); */
+}
+
+.inner-trailer-container {
+  width: 45%;
+  height: 100%;
+  position: relative;
+  /* background-color: aquamarine; */
+}
+
+.play-btn {
+  width: 8%;
+  top: 60%;
+  left: 83%;
+}
+
+.trailer {
+  width: 100%;
+  height: 80%;
+  object-fit: cover;
+}
+
+.characters {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.characters-img {
+  width: 100%;
+  height: 100%;
+}
+
+.characters-cap {
+  top: 40%;
+  left: 33%;
+  font-size: 54px;
+  font-weight: 900;
+  color: aliceblue;
+  letter-spacing: 14px;
+}
+
+.character {
+  width: 65%;
+  height: 70%;
+  /* background-color: aquamarine; */
+}
+
+.character-img-container {
+  width: 35%;
+  height: 100%;
+  justify-content: center;
+  /* background-color: aqua; */
+}
+
+.character-img-inner-container {
+  width: 100%;
+  height: 70%;
+  /* background-color: bisque; */
+}
+
+.character-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  clip-path: circle(47% at 50% 50%);
+}
+
+.charcter-details {
+  width: 65%;
+  justify-content: center;
+  padding-inline: 2em;
+  gap: 1em;
+  /* background-color: rgb(175, 100, 7); */
+}
+
+.character-moments {
+  width: 100%;
+  height: 30%;
+  justify-content: space-between;
+  /* background-color: aqua; */
+}
+
+.character-moment {
+  width: 23%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
