@@ -11,6 +11,44 @@ svg {
   overflow: hidden;
 }
 
+
+header {
+  justify-content: space-between;
+}
+
+.pixar-logo {
+  width: 8.5%;
+  padding-block: 2.25em;
+  padding-inline: 3.25em;
+}
+
+.pixar-logo-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+nav {
+  width: 25%;
+  padding-right: 3.25em;
+  justify-content: center;
+}
+
+ul {
+  list-style: none;
+  justify-content: space-between;
+}
+
+.nav-element {
+  font-family: "Lato", sans-serif;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  color: #333;
+  cursor: pointer;
+}
+
 section {
   width: 100vw;
   height: 70vh;
@@ -96,10 +134,6 @@ section:nth-child(odd) {
   height: 58%;
   justify-content: space-between;
   /* background-color: rgb(57, 41, 148); */
-}
-
-.trailer-heading-container {
-  /* background-color: aliceblue; */
 }
 
 .sub-heading {
